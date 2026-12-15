@@ -1,0 +1,192 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "gate_status_107.json",
+ "status": "OPEN",
+ "supersedes": "audit/CERTIFICATION_MATRIX.md statuses (matrix text unchanged)",
+ "promotion_rule": "OPEN -> IN_PROGRESS -> GREEN needs evidence for the obligation itself; a GREEN K4 theorem cannot promote K5 or K6.",
+ "obligations": [
+  {
+   "id": "K0.1",
+   "obligation": "repository identity",
+   "status": "IN_PROGRESS",
+   "evidence": "branch rosetta-106 pushed; repository metadata record not generated"
+  },
+  {
+   "id": "K0.2",
+   "obligation": "historical SHA existence",
+   "status": "IN_PROGRESS",
+   "evidence": "fdaf990 and 0531112 exist on origin"
+  },
+  {
+   "id": "K0.3",
+   "obligation": "commit chronology",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K0.4",
+   "obligation": "artifact-level provenance",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K1.1",
+   "obligation": "corpus identity",
+   "status": "IN_PROGRESS",
+   "evidence": "corpora_manifest_107.json"
+  },
+  {
+   "id": "K1.2",
+   "obligation": "inscription provenance",
+   "status": "OPEN",
+   "evidence": "ICIT columns only"
+  },
+  {
+   "id": "K1.3",
+   "obligation": "corpus integrity",
+   "status": "IN_PROGRESS",
+   "evidence": "SHA-256 of ICIT, Qur'an, Rundata, Egyptian, Chinese files; PDFs hashed"
+  },
+  {
+   "id": "K2.1",
+   "obligation": "sign concordance",
+   "status": "OPEN",
+   "evidence": "M77<->ICIT only probed for the jar sign (740/342)"
+  },
+  {
+   "id": "K2.2",
+   "obligation": "allograph policy",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K2.3",
+   "obligation": "uncertain/damaged signs",
+   "status": "OPEN",
+   "evidence": "ICIT 000 removed in Rosetta; no uncertainty model"
+  },
+  {
+   "id": "K3.1",
+   "obligation": "frequencies",
+   "status": "IN_PROGRESS",
+   "evidence": "Table I sums = printed totals (kernel-checked); second transcription pending"
+  },
+  {
+   "id": "K3.2",
+   "obligation": "positional distributions",
+   "status": "IN_PROGRESS",
+   "evidence": "sign_evidence_ledger_107.json; dominant classes kernel-checked"
+  },
+  {
+   "id": "K3.3",
+   "obligation": "n-gram/transition statistics",
+   "status": "IN_PROGRESS",
+   "evidence": "Rosetta conditional entropy vs permutation null"
+  },
+  {
+   "id": "K3.4",
+   "obligation": "null/baseline comparison",
+   "status": "IN_PROGRESS",
+   "evidence": "within-text permutation null (formal lemmas); no site hold-out"
+  },
+  {
+   "id": "K4.1",
+   "obligation": "formal syntax",
+   "status": "OPEN",
+   "evidence": "Syntax.lean exists, not certified"
+  },
+  {
+   "id": "K4.2",
+   "obligation": "automaton/operator algebra",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K4.3",
+   "obligation": "cross-prover consistency",
+   "status": "OPEN",
+   "evidence": "Lean only"
+  },
+  {
+   "id": "K5.1",
+   "obligation": "linguistic mapping",
+   "status": "OPEN",
+   "evidence": "no independent linguistic evidence accepted"
+  },
+  {
+   "id": "K5.2",
+   "obligation": "phonological mapping",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K5.3",
+   "obligation": "morphology/grammar",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K5.4",
+   "obligation": "competing hypotheses",
+   "status": "OPEN",
+   "evidence": "Rosetta typology compares scripts, not hypotheses of reading"
+  },
+  {
+   "id": "K6.1",
+   "obligation": "atomic readings",
+   "status": "OPEN",
+   "evidence": "all 417 reading slots empty"
+  },
+  {
+   "id": "K6.2",
+   "obligation": "complete translations",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K6.3",
+   "obligation": "uncertainty",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K7.1",
+   "obligation": "held-out inscriptions",
+   "status": "IN_PROGRESS",
+   "evidence": "holdout_protocol_107.json frozen, no results"
+  },
+  {
+   "id": "K7.2",
+   "obligation": "predictions before reveal",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K7.3",
+   "obligation": "scoring",
+   "status": "OPEN",
+   "evidence": "metrics declared"
+  },
+  {
+   "id": "K8.1",
+   "obligation": "independent reproduction",
+   "status": "OPEN",
+   "evidence": ""
+  },
+  {
+   "id": "K8.2",
+   "obligation": "scholarly review",
+   "status": "OPEN",
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "OPEN": 20,
+  "IN_PROGRESS": 9,
+  "GREEN": 0
+ }
+}
