@@ -65,6 +65,20 @@
   "M77:109",
   "M77:110"
  ],
+ "internal_consistency_checks": {
+  "row_sum_sol_ini_med_fin_equals_tot": {
+   "rows_checked": 417,
+   "failures": []
+  },
+  "column_sums_equal_printed_totals": true,
+  "v1_csv_equals_dictionary": "checked by hand in round 107 (0 differences in 2085 cells)",
+  "limits": "Not an independent reading: the same reader produced all five columns. Row sums catch single-cell errors but not swapped columns inside a row (the M77:023 erratum was exactly such a swap and passed the row sum before and after)."
+ },
+ "blind_ocr_attempt": {
+  "status": "NOT_COMPLETED",
+  "what_was_done": "blind per-cell tesseract pipeline written (never reads the v1 transcription); layout detection works on PDF p. 728 but fails on 729, 733, 734 (skew, contrast, glyph overlap)",
+  "needed": "per-page manual calibration of the row grid and column bands, or a second human reader"
+ },
  "reading": "A sign is complete only if all 8 layers hold. The last four layers are false for every sign, so no sign is complete; the first four are partial-to-full but are descriptive or legacy, not evidence of meaning.",
  "why_blocked": {
   "primary_image_recheck": "audit/table_i and image verification not done for 'verified_vectors' (0 of 417)",
