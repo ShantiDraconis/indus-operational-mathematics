@@ -1,0 +1,439 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "comparative_parameters_107.json",
+ "gate": "K3/K5.4",
+ "status": "IN_PROGRESS",
+ "parameters": {
+  "n_matched": 5000,
+  "draws": 30,
+  "seed": 106,
+  "null": "within-text permutation (formal: Harappan.TextwisePerm.*)",
+  "scope": "typology and statistics only; no phonetic or semantic assignment"
+ },
+ "fuls_word_length_formulas": {
+  "isolating": [
+   0.7,
+   2.81
+  ],
+  "fusional": [
+   1.97,
+   4.71
+  ],
+  "polysynthetic": [
+   2.66,
+   6.41
+  ],
+  "form": "a*G+b",
+  "source": "Wells 2015 App. III"
+ },
+ "inventory_cutoffs": {
+  "alphabetic_max": 36,
+  "syllabic_min": 40,
+  "syllabic_max": 90,
+  "note": "repo simplification: <=36, <=90"
+ },
+ "published_indus_G": {
+  "G": -1.347,
+  "signs": 697
+ },
+ "profiles": {
+  "INDUS_ICIT_all": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 452.1667,
+     "sd": 11.6651
+    },
+    "G": {
+     "mean": -1.2669,
+     "sd": 0.0221
+    },
+    "H1": {
+     "mean": 6.808,
+     "sd": 0.0316
+    },
+    "Hcond": {
+     "mean": 3.3545,
+     "sd": 0.0294
+    },
+    "nmi": {
+     "mean": 0.3673,
+     "sd": 0.0071
+    },
+    "Hcond_null": {
+     "mean": 3.9144,
+     "sd": 0.0344
+    },
+    "nmi_null": {
+     "mean": 0.1232,
+     "sd": 0.0045
+    },
+    "Hcond_over_H1": 0.4927,
+    "seq_gain_bits": 0.5599,
+    "seq_gain_rel": 0.143,
+    "nmi_excess": 0.2441
+   },
+   "N_tokens": 18061,
+   "V_types": 713,
+   "fuls_full": {
+    "G": -1.1882,
+    "B": 153.593,
+    "r2": 0.9321,
+    "points": 104
+   },
+   "fuls_variants": {
+    "all_points": -1.1882,
+    "exclude_w_eq_1": -1.4044,
+    "rank_by_frequency_value": -1.1328,
+    "log2_binned": -1.9333
+   }
+  },
+  "INDUS_ICIT_clean": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 429.1333,
+     "sd": 7.8157
+    },
+    "G": {
+     "mean": -1.2402,
+     "sd": 0.0175
+    },
+    "H1": {
+     "mean": 6.7561,
+     "sd": 0.0243
+    },
+    "Hcond": {
+     "mean": 2.8376,
+     "sd": 0.0312
+    },
+    "nmi": {
+     "mean": 0.4092,
+     "sd": 0.0094
+    },
+    "Hcond_null": {
+     "mean": 3.9525,
+     "sd": 0.027
+    },
+    "nmi_null": {
+     "mean": 0.1273,
+     "sd": 0.0048
+    },
+    "Hcond_over_H1": 0.42,
+    "seq_gain_bits": 1.1149,
+    "seq_gain_rel": 0.2821,
+    "nmi_excess": 0.2819
+   },
+   "N_tokens": 12909,
+   "V_types": 606,
+   "fuls_full": {
+    "G": -1.1785,
+    "B": 126.712,
+    "r2": 0.9315,
+    "points": 91
+   },
+   "fuls_variants": {
+    "all_points": -1.1785,
+    "exclude_w_eq_1": -1.4097,
+    "rank_by_frequency_value": -1.1144,
+    "log2_binned": -2.0863
+   }
+  },
+  "INDUS_ICIT_dedup": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 477.6667,
+     "sd": 8.3308
+    },
+    "G": {
+     "mean": -1.2901,
+     "sd": 0.0212
+    },
+    "H1": {
+     "mean": 6.9028,
+     "sd": 0.0176
+    },
+    "Hcond": {
+     "mean": 3.1769,
+     "sd": 0.0215
+    },
+    "nmi": {
+     "mean": 0.3933,
+     "sd": 0.0073
+    },
+    "Hcond_null": {
+     "mean": 4.1588,
+     "sd": 0.0235
+    },
+    "nmi_null": {
+     "mean": 0.1116,
+     "sd": 0.003
+    },
+    "Hcond_over_H1": 0.4602,
+    "seq_gain_bits": 0.9819,
+    "seq_gain_rel": 0.2361,
+    "nmi_excess": 0.2817
+   },
+   "N_tokens": 9353,
+   "V_types": 606,
+   "fuls_full": {
+    "G": -1.2161,
+    "B": 130.706,
+    "r2": 0.9256,
+    "points": 83
+   },
+   "fuls_variants": {
+    "all_points": -1.2161,
+    "exclude_w_eq_1": -1.4878,
+    "rank_by_frequency_value": -1.1719,
+    "log2_binned": -2.1609
+   }
+  },
+  "INDUS_M77": {
+   "matched": null,
+   "N_tokens": 13372,
+   "V_types": 417,
+   "fuls_full": {
+    "G": -1.0359,
+    "B": 75.023,
+    "r2": 0.9426,
+    "points": 94
+   },
+   "fuls_variants": {
+    "all_points": -1.0359,
+    "exclude_w_eq_1": -1.1634,
+    "rank_by_frequency_value": -0.9458,
+    "log2_binned": -1.7419
+   }
+  },
+  "ARABIC": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 36.0,
+     "sd": 0.0
+    },
+    "G": {
+     "mean": -0.1653,
+     "sd": 0.0599
+    },
+    "H1": {
+     "mean": 4.3777,
+     "sd": 0.0216
+    },
+    "Hcond": {
+     "mean": 3.8089,
+     "sd": 0.0332
+    },
+    "nmi": {
+     "mean": 0.2142,
+     "sd": 0.015
+    },
+    "Hcond_null": {
+     "mean": 4.2095,
+     "sd": 0.0189
+    },
+    "nmi_null": {
+     "mean": 0.0381,
+     "sd": 0.0058
+    },
+    "Hcond_over_H1": 0.8701,
+    "seq_gain_bits": 0.4006,
+    "seq_gain_rel": 0.0952,
+    "nmi_excess": 0.1761
+   },
+   "N_tokens": 332837,
+   "V_types": 36,
+   "fuls_full": {
+    "G": 0.0,
+    "B": 1.0,
+    "r2": 1.0,
+    "points": 36
+   },
+   "fuls_variants": {
+    "all_points": 0.0,
+    "exclude_w_eq_1": null,
+    "rank_by_frequency_value": 0.0,
+    "log2_binned": -0.7429
+   }
+  },
+  "RUNIC": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 20.5667,
+     "sd": 0.8584
+    },
+    "G": {
+     "mean": -0.0565,
+     "sd": 0.0859
+    },
+    "H1": {
+     "mean": 3.7894,
+     "sd": 0.0204
+    },
+    "Hcond": {
+     "mean": 3.2814,
+     "sd": 0.0355
+    },
+    "nmi": {
+     "mean": 0.0719,
+     "sd": 0.0096
+    },
+    "Hcond_null": {
+     "mean": 3.7332,
+     "sd": 0.0201
+    },
+    "nmi_null": {
+     "mean": 0.0196,
+     "sd": 0.0051
+    },
+    "Hcond_over_H1": 0.8659,
+    "seq_gain_bits": 0.4518,
+    "seq_gain_rel": 0.121,
+    "nmi_excess": 0.0523
+   },
+   "N_tokens": 124121,
+   "V_types": 23,
+   "fuls_full": {
+    "G": 0.0,
+    "B": 1.0,
+    "r2": 1.0,
+    "points": 23
+   },
+   "fuls_variants": {
+    "all_points": 0.0,
+    "exclude_w_eq_1": null,
+    "rank_by_frequency_value": 0.0,
+    "log2_binned": -0.9675
+   }
+  },
+  "EGYPTIAN": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 396.7,
+     "sd": 16.39
+    },
+    "G": {
+     "mean": -1.3346,
+     "sd": 0.0246
+    },
+    "H1": {
+     "mean": 6.4966,
+     "sd": 0.0527
+    },
+    "Hcond": {
+     "mean": 3.9654,
+     "sd": 0.0326
+    },
+    "nmi": {
+     "mean": 0.255,
+     "sd": 0.0161
+    },
+    "Hcond_null": {
+     "mean": 4.4898,
+     "sd": 0.0247
+    },
+    "nmi_null": {
+     "mean": 0.1414,
+     "sd": 0.0082
+    },
+    "Hcond_over_H1": 0.6104,
+    "seq_gain_bits": 0.5244,
+    "seq_gain_rel": 0.1168,
+    "nmi_excess": 0.1136
+   },
+   "N_tokens": 463524,
+   "V_types": 1479,
+   "fuls_full": {
+    "G": -0.8776,
+    "B": 112.127,
+    "r2": 0.9056,
+    "points": 343
+   },
+   "fuls_variants": {
+    "all_points": -0.8776,
+    "exclude_w_eq_1": -1.0998,
+    "rank_by_frequency_value": -0.8118,
+    "log2_binned": -1.717
+   }
+  },
+  "CHINESE": {
+   "matched": {
+    "n_target": 5000,
+    "draws": 30,
+    "V": {
+     "mean": 908.3667,
+     "sd": 27.4798
+    },
+    "G": {
+     "mean": -1.6884,
+     "sd": 0.0221
+    },
+    "H1": {
+     "mean": 8.1128,
+     "sd": 0.0745
+    },
+    "Hcond": {
+     "mean": 3.3086,
+     "sd": 0.0577
+    },
+    "nmi": {
+     "mean": 0.5142,
+     "sd": 0.0152
+    },
+    "Hcond_null": {
+     "mean": 3.7884,
+     "sd": 0.0549
+    },
+    "nmi_null": {
+     "mean": 0.3239,
+     "sd": 0.0229
+    },
+    "Hcond_over_H1": 0.4078,
+    "seq_gain_bits": 0.4798,
+    "seq_gain_rel": 0.1266,
+    "nmi_excess": 0.1903
+   },
+   "N_tokens": 51305,
+   "V_types": 2550,
+   "fuls_full": {
+    "G": -1.4348,
+    "B": 984.922,
+    "r2": 0.9734,
+    "points": 165
+   },
+   "fuls_variants": {
+    "all_points": -1.4348,
+    "exclude_w_eq_1": -1.5033,
+    "rank_by_frequency_value": -1.39,
+    "log2_binned": -2.4443
+   }
+  }
+ },
+ "phaistos_published": {
+  "tokens": 242,
+  "sign_types": 45,
+  "groups": 61,
+  "fuls_G": -1.1,
+  "fuls_mean_word_length": 3.9
+ },
+ "limitations": [
+  "genre and unit differ across corpora",
+  "Indus gain falls 28.2% -> 23.6% without exact duplicates",
+  "no site hold-out yet (see holdout_protocol_107.json)",
+  "Fuls G not reproduced exactly"
+ ]
+}

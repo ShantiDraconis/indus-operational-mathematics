@@ -1,0 +1,146 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "metrology_107.json",
+ "gate": "K5.1 (external evidence, non-semantic)",
+ "status": "IN_PROGRESS",
+ "volumetric": {
+  "unit_L": 40.4,
+  "model_behind_table_4_2": "spherical (sphere of radius (Rh+Rv)/2)",
+  "vessels": [
+   {
+    "id": "H-372",
+    "strokes": 3,
+    "Rh": 29.72,
+    "Rv": 31.5,
+    "r_mean": 30.609,
+    "ellipsoid_L": 116.5,
+    "sphere_mean_radius_L": 120.1,
+    "ellipsoid_unit": 38.84,
+    "sphere_unit": 40.04
+   },
+   {
+    "id": "H-371",
+    "strokes": 6,
+    "Rh": 40.81,
+    "Rv": 36.5,
+    "r_mean": 38.657,
+    "ellipsoid_L": 254.7,
+    "sphere_mean_radius_L": 242.0,
+    "ellipsoid_unit": 42.45,
+    "sphere_unit": 40.33
+   },
+   {
+    "id": "H-370",
+    "strokes": 7,
+    "Rh": 39.78,
+    "Rv": 42.0,
+    "r_mean": 40.89,
+    "ellipsoid_L": 278.4,
+    "sphere_mean_radius_L": 286.4,
+    "ellipsoid_unit": 39.77,
+    "sphere_unit": 40.91
+   }
+  ],
+  "statistics": {
+   "ellipsoid_unit": {
+    "mean": 40.353,
+    "max_abs_dev_pct": 5.2,
+    "range_over_mean_pct": 8.95
+   },
+   "sphere_unit": {
+    "mean": 40.427,
+    "max_abs_dev_pct": 1.2,
+    "range_over_mean_pct": 2.15
+   }
+  },
+  "exact_p_min": 0.16666666666666666,
+  "monte_carlo_p": {
+   "sphere": 0.00168,
+   "ellipsoid": 0.028785
+  },
+  "sensitivity": {
+   "sphere": {
+    "rel_range_median": 0.0349,
+    "rel_range_p05": 0.0095,
+    "rel_range_p95": 0.07,
+    "share_rel_range_le_0_0218": 0.2355,
+    "unit_mean_p05": 39.7204,
+    "unit_mean_median": 40.4273,
+    "unit_mean_p95": 41.146
+   },
+   "ellipsoid": {
+    "rel_range_median": 0.0921,
+    "rel_range_p05": 0.0494,
+    "rel_range_p95": 0.1367,
+    "share_rel_range_le_0_0218": 0.0016,
+    "unit_mean_p05": 39.6198,
+    "unit_mean_median": 40.3531,
+    "unit_mean_p95": 41.0895
+   },
+   "assumptions": "thickness +-0.5, rim +-0.5, circumference +-1, inside height +-1 cm, uniform independent; 100000 draws; seed 1071"
+  },
+  "K090": {
+   "volume_L": 80.9,
+   "radius_if_sphere_cm": 26.8,
+   "stated_radius_cm": 16.4,
+   "Rv_needed_for_Rh_16_4_cm": 71.8,
+   "aspect_ratio_needed": 4.38,
+   "status": "NOT_REPRODUCED: Wells gives no method for 16.4 cm; formula (1) with a round pot gives 26.8 cm",
+   "sphere_volume_at_16_4_cm_L": 18.5
+  },
+  "icit_V_plus_n": {
+   "wells_2015": {
+    "V+# tablets": 422,
+    "bas_relief": 246,
+    "incised": 176,
+    "V_first_share": 0.73
+   },
+   "exactly two signs: 700 + 03x": {
+    "n": 391,
+    "TAB_B": 197,
+    "TAB_I": 194,
+    "V_first_in_ICIT_string": 0.836
+   },
+   "700 adjacent to 03x, any length": {
+    "n": 428,
+    "TAB_B": 228,
+    "TAB_I": 200,
+    "V_first_in_ICIT_string": 0.827
+   },
+   "any text containing 700": {
+    "n": 506,
+    "TAB_B": 264,
+    "TAB_I": 242,
+    "V_first_in_ICIT_string": 0.81
+   }
+  }
+ },
+ "weights": {
+  "binary_ratios": [
+   64,
+   32,
+   16,
+   8,
+   4,
+   2,
+   1
+  ],
+  "then": "decimal",
+  "formal": "Harappan.harappan_seven_optimal",
+  "empirical_status": "EXTERNAL/OPEN: no weight corpus tested"
+ },
+ "reading_link": {
+  "V_sign_icit": 700,
+  "strokes_icit": "031-036",
+  "status": "HYPOTHESIS: V+# as volume notation; not a phonetic value"
+ },
+ "requires_for_closure": [
+  "more complete V+# vessels with measured volumes",
+  "reproduce Wells' 422 count or document the discrepancy",
+  "weight corpus (e.g. HARP) pinned by hash"
+ ]
+}
