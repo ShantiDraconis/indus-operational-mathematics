@@ -1,0 +1,92 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "closure_plan_107.json",
+ "status": "OPEN",
+ "honest_state": "No reading of any Indus sign is supported by independent evidence in this repository. Closing the translation means passing K5-K8, which depend on data not yet in hand.",
+ "steps": [
+  {
+   "order": 1,
+   "gate": "K3.1",
+   "task": "independent second transcription of Table I",
+   "inputs": [
+    "Mahadevan PDF a13a2fdb..."
+   ],
+   "done_when": "0 row differences or documented erratum"
+  },
+  {
+   "order": 2,
+   "gate": "K2.1-2.3",
+   "task": "M77<->ICIT concordance (Table II / sign catalogue pages) with uncertainty",
+   "inputs": [
+    "Mahadevan concordance pages",
+    "ICIT sign list"
+   ],
+   "done_when": "explicit many-to-many mapping file with SHA"
+  },
+  {
+   "order": 3,
+   "gate": "K1.2",
+   "task": "pin object/site metadata and exclude duplicate seals (ICIT columns site, type, id)",
+   "done_when": "family key defined and frozen"
+  },
+  {
+   "order": 4,
+   "gate": "K7.1-7.3",
+   "task": "run structural hold-out per holdout_protocol_107.json",
+   "inputs": [
+    "holdout_protocol_107.json"
+   ],
+   "done_when": "prediction file committed first, then scores with CI"
+  },
+  {
+   "order": 5,
+   "gate": "K3.4",
+   "task": "site hold-out for the Rosetta gain and a matched-genre control",
+   "done_when": "gain with CI per held-out site"
+  },
+  {
+   "order": 6,
+   "gate": "K5.4",
+   "task": "register competing hypotheses (logo-syllabic Dravidian, Indo-Aryan, non-linguistic) as claims with predictions",
+   "done_when": "each has a falsifiable prediction on held-out data"
+  },
+  {
+   "order": 7,
+   "gate": "K5.1-5.2",
+   "task": "bilingual or external anchor (e.g. Mesopotamian seal contexts, metrology V+#) pinned by hash",
+   "done_when": "anchor claim at status >= IN_PROGRESS with its own held-out test"
+  },
+  {
+   "order": 8,
+   "gate": "K6.1",
+   "task": "fill `readings` only for signs with an anchor; each as an atomic claim",
+   "done_when": "claims registry entry per reading; ledger status != OPEN"
+  },
+  {
+   "order": 9,
+   "gate": "K6.2-6.3",
+   "task": "compositional translation of held-out texts with alternatives",
+   "done_when": "scored against predeclared metric"
+  },
+  {
+   "order": 10,
+   "gate": "K8",
+   "task": "external reproduction and review",
+   "done_when": "attributable review record"
+  }
+ ],
+ "data_needed_from_user": [
+  "lot 044 image ZIP (132 signs)",
+  "Phaistos disc corpus file with licence",
+  "any weight corpus (HARP) file",
+  "Mahadevan concordance/Table II pages confirmed for transcription"
+ ],
+ "not_possible_here": [
+  "certification of any translation",
+  "K8 (needs external parties)"
+ ]
+}

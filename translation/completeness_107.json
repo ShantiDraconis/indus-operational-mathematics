@@ -1,0 +1,89 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "completeness_107.json",
+ "gate": "K2/K3/K6",
+ "status": "OPEN",
+ "layers": [
+  "table_I_row",
+  "geometry_components",
+  "legacy_hypothesis_record",
+  "visual_annotation_pilot",
+  "primary_image_recheck",
+  "second_independent_transcription",
+  "catalogue_concordance_verified",
+  "independent_semantic_evidence"
+ ],
+ "counts_per_layer": {
+  "table_I_row": 417,
+  "geometry_components": 335,
+  "legacy_hypothesis_record": 417,
+  "visual_annotation_pilot": 35,
+  "primary_image_recheck": 0,
+  "second_independent_transcription": 0,
+  "catalogue_concordance_verified": 0,
+  "independent_semantic_evidence": 0
+ },
+ "distribution_of_layers_complete": {
+  "2": 77,
+  "3": 310,
+  "4": 30
+ },
+ "fully_complete_signs": [],
+ "most_complete": [
+  "M77:001",
+  "M77:002",
+  "M77:003",
+  "M77:004",
+  "M77:005",
+  "M77:006",
+  "M77:007",
+  "M77:008",
+  "M77:009",
+  "M77:010",
+  "M77:086",
+  "M77:087",
+  "M77:088",
+  "M77:089",
+  "M77:090",
+  "M77:091",
+  "M77:092",
+  "M77:093",
+  "M77:094",
+  "M77:095",
+  "M77:096",
+  "M77:102",
+  "M77:103",
+  "M77:104",
+  "M77:105",
+  "M77:106",
+  "M77:107",
+  "M77:108",
+  "M77:109",
+  "M77:110"
+ ],
+ "internal_consistency_checks": {
+  "row_sum_sol_ini_med_fin_equals_tot": {
+   "rows_checked": 417,
+   "failures": []
+  },
+  "column_sums_equal_printed_totals": true,
+  "v1_csv_equals_dictionary": "checked by hand in round 107 (0 differences in 2085 cells)",
+  "limits": "Not an independent reading: the same reader produced all five columns. Row sums catch single-cell errors but not swapped columns inside a row (the M77:023 erratum was exactly such a swap and passed the row sum before and after)."
+ },
+ "blind_ocr_attempt": {
+  "status": "NOT_COMPLETED",
+  "what_was_done": "blind per-cell tesseract pipeline written (never reads the v1 transcription); layout detection works on PDF p. 728 but fails on 729, 733, 734 (skew, contrast, glyph overlap)",
+  "needed": "per-page manual calibration of the row grid and column bands, or a second human reader"
+ },
+ "reading": "A sign is complete only if all 8 layers hold. The last four layers are false for every sign, so no sign is complete; the first four are partial-to-full but are descriptive or legacy, not evidence of meaning.",
+ "why_blocked": {
+  "primary_image_recheck": "audit/table_i and image verification not done for 'verified_vectors' (0 of 417)",
+  "second_independent_transcription": "audit/table_i/Tabela_I_v2_amostra.csv is an empty form (2090 of 2090 cells missing)",
+  "catalogue_concordance_verified": "dictionary/catalogue_concordance_seed.json verified_matches = 0",
+  "independent_semantic_evidence": "K5 OPEN"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "version": "107",
+ "round": 107,
+ "base_commit": "0531112",
+ "firewall": "OBSERVED/DERIVED/FORMAL/HYPOTHESIS/EXTERNAL/OPEN/REFUTED; no translation, phonetic or semantic claim is promoted by Lean or statistics alone",
+ "translation_certified": false,
+ "file": "corpora_manifest_107.json",
+ "gate": "K1",
+ "status": "IN_PROGRESS",
+ "policy": "Third-party texts are NOT redistributed in this repository. fetch_sources.sh clones each repository at the pinned commit into rosetta/.cache; rosetta.py verifies the SHA-256 of every file before computing anything.",
+ "sources": [
+  {
+   "id": "INDUS_ICIT_FIELDCADY",
+   "script": "Indus (ICIT / Wells-Fuls sign numbering)",
+   "repo": "https://github.com/field-cady/indus_valley_script_corpus",
+   "commit": "30308260d8da50151a79185c9e98404db9da331a",
+   "path": "inscriptions.csv",
+   "sha256": "c22d39c3c2bda869c67fb01e7f2b4cdc64cc424405eafe89550d1702216b3429",
+   "license": "MIT",
+   "used_fields": [
+    "dir.",
+    "complete",
+    "text"
+   ],
+   "firewall": "Only numeric sign sequences, direction and completeness are used. Sanskrit/translation columns are hypotheses and are ignored."
+  },
+  {
+   "id": "INDUS_M77_TABLE_I",
+   "script": "Indus (Mahadevan 1977 numbering)",
+   "repo": "this repository",
+   "path": "dictionary/0{21,22,54..59}_mahadevan_frequency_transcription.json",
+   "source_pdf_sha256": "a13a2fdb1eb1943c5621d6612ea2b72d89c63ae56f7d02f810d135f486d07375",
+   "license": "transcribed counts (facts) from Mahadevan 1977, Table I, printed pp. 717-723",
+   "used_fields": [
+    "sol",
+    "ini",
+    "med",
+    "fin",
+    "total"
+   ]
+  },
+  {
+   "id": "ARABIC_QURAN_TANZIL",
+   "script": "Arabic (abjad)",
+   "repo": "https://github.com/risan/quran-json",
+   "commit": "6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123",
+   "path": "data/tanzil/simple-clean.json",
+   "sha256": "c073e908f5ca16978328652d38648e65c15c69f4ea15c5392056c226339eacfa",
+   "license": "Tanzil text (verbatim use with attribution); only aggregate statistics are stored here",
+   "unit": "letter (U+0621..U+064A), text = verse, word = space-delimited"
+  },
+  {
+   "id": "RUNIC_RUNDATA_VIKING",
+   "script": "Runic (Younger Futhark, Viking Age subset)",
+   "repo": "https://github.com/fralik/rundata-net",
+   "commit": "69556468fbc9604e27b66772c661fdaafd09551f",
+   "path": "rundatanet/static/runes/runes.sqlite3",
+   "sha256": "988a7c993d2a9c5ed008b739a9320ff8bec39614ebbb227c301fb4ab07d18182",
+   "license": "Scandinavian Runic-text Database, ODbL / DbCL",
+   "unit": "transliterated rune (lowercase letters and R), text = inscription with dating starting 'V', word = divider-delimited"
+  },
+  {
+   "id": "EGYPTIAN_TLA_GARDINER",
+   "script": "Egyptian hieroglyphic (Gardiner codes)",
+   "repo": "https://github.com/mattia-decao/hiero-transformer",
+   "commit": "0b95a9bec2a1f133db753914b1269eb97032758c",
+   "path": "training_data.zip",
+   "sha256": "93ee13a420f743f5fcf735b3afb76efb8550f0c4db3aede5b202aa7f9d6f2bc3",
+   "license": "derived from BBAW/SAW Thesaurus Linguae Aegyptiae 2018 snapshot, CC BY-SA 4.0",
+   "unit": "Gardiner sign code, text = sentence, word = space-delimited group"
+  },
+  {
+   "id": "CHINESE_LUNYU_MENGZI",
+   "script": "Chinese (classical, characters)",
+   "repo": "https://github.com/chinese-poetry/chinese-poetry",
+   "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+   "paths": {
+    "论语/lunyu.json": "bc336a3839706377892719db44c48a09794a493190535a42bf1c7d4c4233e96c",
+    "四书五经/mengzi.json": "349888018acd0b3fea58de92e53403b8c77640d84b1ae9d37360d5ff1966bcdc"
+   },
+   "license": "MIT (repository); texts are pre-modern public domain",
+   "unit": "CJK character (U+4E00..U+9FFF), text = paragraph; no word segmentation"
+  }
+ ],
+ "printed_sources": [
+  {
+   "id": "MAHADEVAN_1977",
+   "sha256": "a13a2fdb1eb1943c5621d6612ea2b72d89c63ae56f7d02f810d135f486d07375",
+   "pages": 842,
+   "used": "Table I pp. 717-723 (PDF 728-734)",
+   "not_yet_used": "Table II pairs pp. 724-745 (2758 pair types); concordance; texts"
+  },
+  {
+   "id": "WELLS_2015",
+   "sha256": "27f45a680c021d75bc757fecb948e63ddc1bbcc5af5cd9130369a959d857fedc",
+   "pages": 161,
+   "used": "ch. 4 Tables 4.1-4.2 (PDF 77-78); App. III Fuls formulas (PDF 150-151); V+# counts pp. 57-58"
+  }
+ ],
+ "missing": [
+  {
+   "id": "PHAISTOS",
+   "status": "no pinned corpus",
+   "published_values_only": {
+    "sign_types": 45,
+    "tokens": 242,
+    "groups": 61,
+    "G": -1.1,
+    "mean_word_length": 3.9
+   }
+  },
+  {
+   "id": "LOT_044_IMAGES",
+   "status": "image ZIP absent"
+  },
+  {
+   "id": "MAHADEVAN_CONCORDANCE",
+   "status": "not transcribed"
+  }
+ ],
+ "checks_done": [
+  "SHA-256 of every external file verified by rosetta.py before computing"
+ ],
+ "checks_open": [
+  "K1.2 object/site mapping beyond ICIT columns",
+  "K1.3 normalization log for ICIT 000/broken signs"
+ ]
+}
